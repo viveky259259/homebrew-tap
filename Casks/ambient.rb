@@ -2,8 +2,9 @@ cask "ambient" do
   version "0.11.0"
   sha256 "8eef90572ae0e0c785a8dcbf6f55075791b15a68cde37adfeb8f5269e08129cb"
 
-  # ?ref=brew labels these downloads in yaml.cafe's counts, which store no IP address or cookie.
-  url "https://yaml.cafe/downloads/Ambient-#{version}.dmg?ref=brew"
+  # The GitHub release's own disk image, the same file yaml.cafe serves.
+  url "https://github.com/viveky259259/ambient/releases/download/v#{version}/Ambient-#{version}.dmg",
+      verified: "github.com/viveky259259/ambient/"
   name "Ambient"
   desc "Notch island, notifications and Dock glow for coding agents"
   homepage "https://yaml.cafe/"
